@@ -43,24 +43,7 @@
 
 <br/>
 
-<!-- Stats -->
-<h3 align="center">▸ PLAYER STATS</h3>
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=subratd4s&show_icons=true&theme=radical&hide_border=true&bg_color=05060F&title_color=9D6BFF&icon_color=6FE3FF&text_color=E9EAFB" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subratd4s&layout=compact&hide_border=true&bg_color=05060F&title_color=9D6BFF&text_color=E9EAFB" />
-</div>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=subratd4s&bg_color=05060F&color=E9EAFB&line=9D6BFF&point=6FE3FF&area=true&area_color=9D6BFF&hide_border=true" />
-</div>
-
-<!-- Snake eating your contribution graph (needs the workflow below) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/subratd4s/subratd4s/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/subratd4s/subratd4s/output/snake.svg" />
-  </picture>
-</div>
 
 <!-- Footer wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D6BFF,100:05060F&height=120&section=footer" width="100%"/>
